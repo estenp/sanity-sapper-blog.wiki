@@ -1,0 +1,1 @@
+https://fonts.google.com/selection?category=Display&selection.family=Astloch|Averia+Serif+Libre|Bungee+Inline|Bungee+Shade|Cabin+Sketch|Creepster|Ewert|Faster+One|Fredericka+the+Great|Hanalei+Fill|Kelly+Slab|Megrim|Nova+Square|Pirata+One|Rye|Sancreek|Supermercado+One|Trade+Winds|UnifrakturCook:700|UnifrakturMaguntia
